@@ -4,6 +4,7 @@ CQRS event store implemented in Elixir. Uses PostgreSQL as the underlying storag
 
 - [[Frequently asked questions|FAQ]]
 - [[Getting help]]
+- [[Architecture overview]]
 - [[External resources]]
 
 #### Further reading
