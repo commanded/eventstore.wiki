@@ -1,0 +1,1 @@
+- [Awesome Elixir and CQRS](https://github.com/slashdotdash/awesome-elixir-cqrs) by Ben Smith - A curated list of awesome Elixir and Command Query Responsibility Segregation (CQRS) resources.
