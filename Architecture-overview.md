@@ -4,6 +4,7 @@ EventStore creates multiple connections to the Postres database:
 
 - a pooled connection, that you configure via `config/config.exs`, used for most database operations (e.g. reading/appending events);
 - a connection used to listen for event notifications (using Postgres' `LISTEN` / `NOTIFY`);
+- a connection used to read events when triggered by the above event notification;
 - and another connection for subscription [advisory locks](https://www.postgresql.org/docs/current/static/explicit-locking.html#ADVISORY-LOCKS).
 
 The pooled connection uses `:exp` back-off. However the other connections use `:stop` back-off so that the connection process terminates when the database connection is broken. These connections are monitored by another process and will be restarted. 
