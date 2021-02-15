@@ -6,7 +6,7 @@ EventStore creates multiple connections to the Postres database:
 - a connection used to listen for event notifications (using Postgres' `LISTEN` / `NOTIFY`);
 - and another connection for subscription [advisory locks](https://www.postgresql.org/docs/current/static/explicit-locking.html#ADVISORY-LOCKS).
 
-If you configure EventStore to use a `pool_size` of 10, then you will have 13 Postgres database connections in total. 
+If you configure EventStore to use a `pool_size` of 10, then you will have 12 Postgres database connections in total. 
 
 The pooled connection uses `:exp` back-off. However the other connections use `:stop` back-off so that the connection process terminates when the database connection is broken. These connections are monitored by another process and will be restarted. 
 
