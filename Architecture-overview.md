@@ -4,7 +4,6 @@ EventStore creates multiple connections to the Postres database:
 
 - a pooled connection, that you configure via `config/config.exs`, used for most database operations (e.g. reading/appending events);
 - a connection used to listen for event notifications (using Postgres' `LISTEN` / `NOTIFY`);
-- a connection used to read events when triggered by the above event notification;
 - and another connection for subscription [advisory locks](https://www.postgresql.org/docs/current/static/explicit-locking.html#ADVISORY-LOCKS).
 
 If you configure EventStore to use a `pool_size` of 10, then you will have 13 Postgres database connections in total. 
